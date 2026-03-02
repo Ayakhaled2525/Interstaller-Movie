@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interstellar - Movie Page</title>
+</head>
+<body>
+    <img src = "./interstellar_ver2_xxlg.jpeg" alt="installer movie image"  width = "200" height="300">
+    <h1>Interstellar</h1>
+    <h2>Sci-Fi | Adventure | Drama | 2014 </h2>
+    <p>
+       <b>Interstellar</b> is a 2014 epic science fiction film directed <i> by Christopher Nolan.</i> 
+        A team of astronauts travel through a wormhole near Saturn in search of a new home for humanity. 
+        The film explores themes of love, time, and survival beyond the stars.  
+    </p>
+    
+   <a href="https://www.imdb.com/title/tt0816692/" target="_blank"> Visit Interstellar on IMDB</a>
+   <hr>
+
+   <h3> Main Cast </h3>
+   <ul>
+    <li>Matthew McConaughey — Cooper</li>
+    <li>Anne Hathaway — Dr. Brand</li>
+    <li>Jessica Chastain — Adult Murph</li>
+    <li>Matt Damon — Dr. Mann</li>
+    <li>Michael Caine — Professor Brand</li>
+   </ul>
+   
+   <h3>Top 3 Scenes</h3>
+   <ol>
+    <li>The giant tidal wave on the water planet</li>
+    <li>Docking with the spinning Endurance station</li>
+    <li>Cooper watching years of missed messages from his kids</li>
+   </ol>
+   <hr>
+                     
+  <h3>Movie Data</h3>
+  <table border="1">
+     <caption>Interstellar — Key Facts</caption>
+     <thead>
+        <tr>
+            <th>Category</th>
+            <th>Details </th>
+            <th>Value</th>
+        </tr>
+     </thead>
+
+     <tbody >
+        <tr>
+            <td>Director</td>
+            <td>Christopher Nolan</td>
+            <td>—</td>
+        </tr>
+
+        <tr>
+            <td>Budget</td>
+            <td>Production Cost</td>
+            <td>$165 million</td>
+        </tr>
+
+        <tr>
+            <td>Box Office</td>
+            <td>Worldwide Revenue</td>
+            <td>$773 million</td>
+        </tr>
+
+        <tr>
+            <td>IMDB Rating</td>
+            <td>Out of 10</td>
+            <td>8.7 / 10</td>
+        </tr>
+
+        <tr>
+            <td>Oscar Award</td>
+            <td>Best Visual Effects</td>
+            <td>2015</td>
+        </tr>
+     </tbody>
+  </table>
+  <hr>
+
+      <h3>Official Trailer</h3>
+      <!--  video -->
+      <iframe width="560" height="315" 
+      src="https://www.youtube.com/embed/zSWdZVtXT7E?si=ck4YAxrOc0pioCXX" 
+      title="YouTube video player" frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+       referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+   <hr>
+
+     <h3> Rate the Movie</h3>
+   <form method="get">
+       <!-- Name  -->
+     <label for="name">Your Name: </label>
+     <br>
+     <input type="text" id="name" name="name" placeholder="Enter your name">
+     <br>
+     <br>
+          <!-- Email  -->
+     <label for="email">Your Email: </label>
+     <br>
+     <input type="email" id="email" name="email" placeholder="Enter your email">
+     <br>
+     <br>
+      <!-- Rating -->
+     <label >Your Rating: </label>
+     <br>
+     <input type="radio" id="Poor" value="1" name ="rate">
+     <label for="Poor">&#9733; Poor</label><!-- ★ -->
+     
+     <br>
+
+     <input type="radio"  id="Fair" value="2" name ="rate"> 
+     <label for="Fair">&#9733;&#9733; Fair</label>  <!-- ★★ -->
+     <br>
+
+     <input type="radio" id="Good"  value="3" name ="rate">
+     <label for="Good">&#9733;&#9733;&#9733; Good</label>  <!-- ★★★ -->
+     <br>
+
+     <input type="radio" id="Great"  value="4" name ="rate">
+     <label for="Great">&#9733;&#9733;&#9733;&#9733; Great</label>  <!-- ★★★★ -->
+     <br>
+
+     <input type="radio" id="Amazing" value="5" name ="rate" >
+     <label for="Amazing"> &#9733;&#9733;&#9733;&#9733;&#9733;Amazing</label> <!-- ★★★★★-->
+     <br>
+     <br>
+        <!-- Favourite -->
+     <label> Why did you like it? (choose all that apply)</label>
+      <br> 
+
+      <input type="checkbox" id="story" name="Like" value="story">
+      <label for="story">The Story</label>
+      <br>
+
+      <input type="checkbox" id="effects" name="Like" value="Effects">
+      <label for="effects">Visual Effects</label>
+      <br>
+
+      <input type="checkbox" id="music" name="Like" value="Music">
+      <label for="music">Hans Zimmer's Music</label>
+      <br>
+
+      <input type="checkbox" id="acting" name="Like" value="Acting">
+      <label for="acting">The Acting</label>
+      <br>
+      <br>
+        <!-- classify -->
+      <label for="Classify" >How would you classify this film?</label>
+      <br>
+       <select id="Classify" name="classify"> 
+        <option value="0" >-- choose --</option>
+        <option value="master" >A Masterpiece</option>
+        <option value="top10">One of my Top 10 Films</option>
+        <option value="Good" >Really Good</option>
+        <option value="Average" >Average </option>
+        <option value="dislike" >Didn't Like It</option>
+       </select>
+       <br>
+       <br>
+       <!-- Review  -->
+       <label for="Review">Write Your Review:</label>
+       <br>
+       <textarea id="Review" name="Review" rows="4" cols="50" placeholder="Share your thoughts about the movie..."></textarea>
+         <br>
+         <br>
+       <button type="submit">Submit Review</button>
+         <br>
+   </form>
+       <hr>
+
+       <footer>
+        <p>
+            Created by: <b> GDG Team  </b>© 2026
+        </p>
+       </footer>
+
+</body>
+</html>
